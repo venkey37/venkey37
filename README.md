@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 Currently learning Java Full Stack Development<br>- 💻 Interested in Backend Development and Web Applications<br>- 🚀 Building projects using Java, Spring Boot, HTML, CSS, and JavaScript<br>- 📚 Practicing Data Structures and Algorithms<br>- 🎯 Goal: Become a Software Engineer
+🌱  Java Full Stack Development<br>- 💻 Interested in Backend Development and Web Applications<br>- 🚀 Building projects using Java, Spring Boot, HTML, CSS, and JavaScript<br>- 📚 Practicing Data Structures and Algorithms<br>- 🎯 Goal: Become a Software Engineer
 
 
 ## 🌐 Socials:
